@@ -4,6 +4,8 @@ This is Class Project of Awais and Shah Rukh for Advanced Software Engineering C
 # TASK
 We were supposed to create an Ionic Multi-Platform application where we had to Use Google Firebase Realtime database combined with Google Fire Auth to create credentials and then use those to login!
 
+BOTH SHAHRUKH and AWAIS equally contributed. Shahrukh's strong hold is using Maps services where as Awais was good enough to Visualize them!
+
 Please see below code for App Component!
 ## Google Firebase Credentials:
 ![](https://github.com/srkhvx/ASE/blob/Lab-6/creds.PNG)
