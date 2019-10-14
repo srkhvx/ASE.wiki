@@ -29,7 +29,7 @@ Creating a CRUD Application!
 
 
 ### Data Storing in MongoDB
-![](https://github.com/srkhvx/ASE/blob/ICP-7B/MongoDB.JPG
+![](https://github.com/srkhvx/ASE/blob/ICP-7B/MongoDB.JPG)
 
 
 These steps have all been explained in way more detail in the Video Submission!
